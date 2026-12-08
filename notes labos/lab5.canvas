@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"98dfa644b45a452d","type":"text","text":"openssl s_client -connect web:443","x":-6,"y":-1280,"width":304,"height":60},
+		{"id":"befa8be58b1f01cb","type":"text","text":"TLSv1.2 (mauvais)","x":89,"y":-1420,"width":114,"height":60},
+		{"id":"d56150ecbeda302c","type":"text","text":"labo05","x":93,"y":-1160,"width":110,"height":60},
+		{"id":"17506c3a299bb027","type":"text","text":"/etc/nginx/certs","x":66,"y":-2020,"width":160,"height":60},
+		{"id":"285cd63cee0d49f2","type":"text","text":"/etc/nginx","x":81,"y":-1900,"width":128,"height":60},
+		{"id":"fc275079ecd525a0","type":"text","text":"/etc/nginx/certs/web.key","x":259,"y":-2020,"width":250,"height":60},
+		{"id":"117d1fcbfcd81bde","type":"text","text":"/etc/nginx/certs/web.crt ","x":-208,"y":-2020,"width":250,"height":60},
+		{"id":"fc332434f8d84cfb","type":"text","text":"/etc/nginx/sites-enabled/default","x":54,"y":-1740,"width":183,"height":60},
+		{"id":"f996244ffb190048","type":"text","text":"nano","x":-96,"y":-1740,"width":90,"height":60},
+		{"id":"8823a005f7ff70ad","type":"text","text":"ssl_protocols TLSv1.3","x":340,"y":-1740,"width":143,"height":60},
+		{"id":"78dd03552e239fcf","type":"text","text":"nginx -s reload","x":-304,"y":-1740,"width":167,"height":60},
+		{"id":"2cd549d91e868b44","type":"text","text":"[Comment configurer Nginx pour utiliser TLS 1.2 / 1.3 uniquement - nixCraft](https://www.cyberciti.biz/faq/configure-nginx-to-use-only-tls-1-2-and-1-3/#Configure_TLS_1.3_in_Nginx)","x":-387,"y":-1845,"width":250,"height":60},
+		{"id":"7e8148bbdd5f92cc","type":"text","text":"[Configuration des serveurs HTTPS](https://nginx.org/en/docs/http/configuring_https_servers.html)","x":-387,"y":-1900,"width":250,"height":50},
+		{"id":"25043f87358f197a","type":"text","text":"objectif : QUE TLSv1.3","x":46,"y":-1540,"width":201,"height":50},
+		{"id":"139067f52c2abacf","type":"text","text":"-tls1_3","x":340,"y":-1280,"width":109,"height":60},
+		{"id":"c5de29fa8e5c5c45","type":"text","text":"-tls1_2","x":-209,"y":-1280,"width":113,"height":60},
+		{"id":"1d6ea21b8796f416","type":"text","text":"TLSv1.3 = connected\nTLS1.2 = refusé","x":39,"y":-1040,"width":216,"height":60}
+	],
+	"edges":[
+		{"id":"c082dd53e6da684c","fromNode":"d56150ecbeda302c","fromSide":"top","toNode":"98dfa644b45a452d","toSide":"bottom"},
+		{"id":"7bfd04e23f1ced5d","fromNode":"98dfa644b45a452d","fromSide":"top","toNode":"befa8be58b1f01cb","toSide":"bottom"},
+		{"id":"3243dec203b4ca54","fromNode":"befa8be58b1f01cb","fromSide":"top","toNode":"25043f87358f197a","toSide":"bottom"},
+		{"id":"1298f42590ccae8a","fromNode":"285cd63cee0d49f2","fromSide":"top","toNode":"17506c3a299bb027","toSide":"bottom"},
+		{"id":"26533b07d37ddc01","fromNode":"17506c3a299bb027","fromSide":"left","toNode":"117d1fcbfcd81bde","toSide":"right"},
+		{"id":"422601d7b218ca42","fromNode":"17506c3a299bb027","fromSide":"right","toNode":"fc275079ecd525a0","toSide":"left"},
+		{"id":"808b5f828eac6ea9","fromNode":"fc332434f8d84cfb","fromSide":"left","toNode":"f996244ffb190048","toSide":"right"},
+		{"id":"84738ba2f3bc0f2a","fromNode":"25043f87358f197a","fromSide":"top","toNode":"fc332434f8d84cfb","toSide":"bottom"},
+		{"id":"332b6555e9d56ee4","fromNode":"fc332434f8d84cfb","fromSide":"top","toNode":"285cd63cee0d49f2","toSide":"bottom"},
+		{"id":"8f6845e2f1bfe0f6","fromNode":"8823a005f7ff70ad","fromSide":"left","toNode":"fc332434f8d84cfb","toSide":"right"},
+		{"id":"0de5fca3d7614bfa","fromNode":"f996244ffb190048","fromSide":"left","toNode":"78dd03552e239fcf","toSide":"right"},
+		{"id":"d4bac3679e83b958","fromNode":"f996244ffb190048","fromSide":"top","toNode":"2cd549d91e868b44","toSide":"right"},
+		{"id":"721a8d8338945567","fromNode":"f996244ffb190048","fromSide":"top","toNode":"7e8148bbdd5f92cc","toSide":"right"},
+		{"id":"3ceb81cc2440f415","fromNode":"98dfa644b45a452d","fromSide":"left","toNode":"c5de29fa8e5c5c45","toSide":"right"},
+		{"id":"1c10209842f57e57","fromNode":"98dfa644b45a452d","fromSide":"right","toNode":"139067f52c2abacf","toSide":"left"},
+		{"id":"03106fe9f432abba","fromNode":"d56150ecbeda302c","fromSide":"bottom","toNode":"1d6ea21b8796f416","toSide":"top"}
+	]
+}
