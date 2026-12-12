@@ -3,6 +3,7 @@
 ## Cybersécurité
 - [INE](https://ine.com) : parcours de préparation à l'eJPT
 - [Bugbounty](https://github.com/akr3ch/BugBountyBooks.git) : Livres
+- [exploit db](https://www.exploit-db.com/) : CVE DB
 
 ## Réseau
 - [Cisco forma](https://www.netacad.com/fr/catalogs/learn) : Simulation réseau + catalogue de formation
