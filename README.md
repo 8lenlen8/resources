@@ -16,3 +16,7 @@
   
 ## Veille technologique
 - [Pearltrees](https://www.pearltrees.com/8888888)
+- [CERT-FR]([https://cert.cyber.gouv.fr/)
+- [IT-CONNECT](https://www.it-connect.fr/)
+- [bleepingcomputer](https://www.bleepingcomputer.com/)
+- [BONJOUR LA FUITE](https://bonjourlafuite.eu.org/)
