@@ -21,3 +21,4 @@
 - [IT-CONNECT](https://www.it-connect.fr/)
 - [bleepingcomputer](https://www.bleepingcomputer.com/)
 - [BONJOUR LA FUITE](https://bonjourlafuite.eu.org/)
+- [bug bounty](https://yeswehack.com/)
