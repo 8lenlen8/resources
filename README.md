@@ -22,3 +22,7 @@
 - [IT-CONNECT](https://www.it-connect.fr/)
 - [bleepingcomputer](https://www.bleepingcomputer.com/)
 - [BONJOUR LA FUITE](https://bonjourlafuite.eu.org/)
+
+## Youtube
+
+- [Julien code](https://www.youtube.com/@JulienCode/videos)
